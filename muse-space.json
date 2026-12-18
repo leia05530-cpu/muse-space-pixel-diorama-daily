@@ -1,0 +1,25 @@
+{
+  "spec": "1",
+  "name": "像素箱庭日报",
+  "version": "1.0.0",
+  "category": "游戏娱乐",
+  "tags": [
+    "像素箱庭",
+    "日报",
+    "天气",
+    "日记"
+  ],
+  "summary": "像素小房间里看天气、AI新闻简报与日记",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "bilibili": "",
+      "douyin": "",
+      "xiaohongshu": "",
+      "x": ""
+    }
+  }
+}

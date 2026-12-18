@@ -1,0 +1,8 @@
+{
+  "description": "像素风箱庭空间：天气预报、AI新闻简报、日记、角色房间。",
+  "entry": "client/dist/index.html",
+  "name": "像素箱庭日报",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "pixel-diorama-daily"
+}
