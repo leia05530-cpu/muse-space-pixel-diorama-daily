@@ -27,5 +27,9 @@
 
 > [Easy Muse](https://bosiai.xyz)：Muse 中文用户的第一站，邀请码、空间、提示词和教程都在这里。
 
+## 灵感来源与致谢
+- 灵感来源：[museaicode.cc](https://museaicode.cc/zh-CN/muse-spaces)「房间 / 箱庭 / 换装」分类中 @Matuda_Familiar 的像素箱庭日报形态。
+- 本空间为受上述公开形态启发的独立重写：代码、图形与文案均为原创，未复制原作品的源码或素材；原作者保留其作品的全部权利。
+
 ## 许可证
 MIT
